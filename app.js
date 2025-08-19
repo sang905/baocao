@@ -1,0 +1,1 @@
+console.log('Ứng dụng Ghi Lô khởi động thành công');
